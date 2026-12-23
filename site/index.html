@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<script>(function(){var h=location.hostname;if(/\.workers\.dev$/.test(h)){location.replace("https://damecharlie.co.uk"+location.pathname+location.search+location.hash)}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Pet's Own Christmas Movie, Made From Your Photos | Dame Charlie</title>
+<meta name="description" content="Personalised, true-to-life Christmas movies and gifts starring your dog or cat, made with AI from your photos. Movies from £29. Ready within 6 hours in the daytime. UK. Order by 24 December for Christmas Day.">
+<meta property="og:title" content="Your pet's own Christmas movie, made from your photos">
+<meta property="og:description" content="True-to-life Christmas movies, Nice List videos, cards and certificates starring your pet. Movies from £29. Made with AI in the UK.">
+<meta property="og:image" content="assets/og.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<style>
+:root{--wine:#5a1420;--wine-d:#2b0f1a;--gold:#c9a24a;--cream:#fbf6ee;--ink:#2a2220;--muted:#6f625c;--green:#1f4d3a;--line:#e8ddcf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em;color:var(--wine-d)}
+h1{font-size:clamp(2rem,6vw,3.2rem)}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);text-align:center}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:var(--wine)}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.lead{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 32px}
+.btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;font-size:1rem;border:2px solid var(--wine);text-align:center}
+.btn:hover{background:var(--wine-d);border-color:var(--wine-d)}
+.btn.ghost{background:transparent;color:var(--wine)}
+.btn.ghost:hover{background:#fff}
+.btn.small{padding:10px 16px;font-size:.95rem}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,238,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--wine-d);font-family:Georgia,serif;font-weight:700;font-size:1.15rem}
+.brand img{width:38px;height:38px;border-radius:50%}
+.brand small{display:block;font-family:-apple-system,Segoe UI,sans-serif;font-weight:400;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+/* hero */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);padding:40px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;grid-template-areas:"t v" "c v";column-gap:40px;align-items:center}
+.h-t{grid-area:t;align-self:end}.h-c{grid-area:c;align-self:start}.h-v{grid-area:v}
+.kicker{display:inline-block;background:#f3e6d0;color:var(--wine);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.hero p.sub{font-size:1.15rem;color:#4a3f3a}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.92rem;margin:0;padding:0;list-style:none}
+.facts li:before{content:"✓ ";color:var(--green);font-weight:700}
+.video-card{background:#000;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(43,15,26,.25);max-width:380px;margin:0 auto}
+.video-card video{width:100%;aspect-ratio:9/16;object-fit:cover}
+.caption{text-align:center;font-size:.85rem;color:var(--muted);margin-top:10px}
+/* selling points */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.point{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.point .ico{font-size:1.6rem;margin-bottom:6px}
+.point p{color:#4a3f3a;margin:0}
+/* before after */
+.ba{background:#fff}
+.ba img{border-radius:16px;margin:0 auto;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line);position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:20px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+/* products */
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.card.wide img{aspect-ratio:auto}
+.card .body{padding:18px;display:flex;flex-direction:column;flex:1}
+.price{font-family:Georgia,serif;font-size:1.6rem;color:var(--wine);font-weight:700;margin-bottom:6px}
+.card ul{padding-left:18px;margin:0 0 16px;color:#4a3f3a;font-size:.95rem}
+.card .btn{margin-top:auto}
+.watch{display:inline-block;color:var(--wine);font-weight:700;text-decoration:underline;text-underline-offset:3px;margin:0 0 14px}
+.more{text-align:center;margin:26px 0 0;font-weight:700}
+.products.two{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}
+#gifts,#more,#letter{scroll-margin-top:74px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--green);background:#e4efe8;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.addons{background:#fff;border:1px dashed var(--gold);border-radius:16px;padding:18px 22px;margin-top:26px;font-size:.95rem}
+.addons strong{color:var(--wine-d)}
+.hero .giftlink{margin:10px 0 0;font-weight:700;text-align:center}
+.hero .giftlink a{color:var(--wine);text-underline-offset:3px}
+.giftbox{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:16px 18px;margin-top:18px;display:grid;grid-template-columns:88px 1fr;gap:10px 14px;align-items:center}
+.giftbox img{width:88px;height:110px;object-fit:cover;border-radius:10px}
+.giftbox .gk{display:block;font-size:.85rem;font-weight:700;color:var(--green)}
+.giftbox strong{display:block;color:var(--wine-d);font-family:Georgia,serif;font-size:1.25rem}
+.giftbox p{grid-column:1/-1;margin:0;font-size:.95rem;color:#4a3f3a}
+.giftbox .btn{grid-column:1/-1;width:100%}
+/* free */
+.free{background:var(--wine-d);color:#fbeee0}
+.free h2{color:#fff}
+.free .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+.free img{border-radius:14px;max-width:320px;margin:0 auto;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.free p{color:#f1dfd0}
+.free .btn{background:var(--gold);border-color:var(--gold);color:var(--wine-d)}
+.free h2{text-align:left}
+/* charlie */
+.charlie{background:#fff}
+.charlie .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair figure{margin:0}
+.pair img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.pair figcaption{font-size:.82rem;color:var(--muted);text-align:center;margin-top:6px}
+.charlie h2{text-align:left}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--wine-d)}
+details p{margin:10px 0 0;color:#4a3f3a}
+.faq{max-width:760px;margin:0 auto}
+/* name preview */
+.form{display:grid;grid-template-columns:1.25fr 1fr;gap:10px;margin:0 0 14px}
+.form label{display:block;font-size:.82rem;font-weight:700;color:var(--wine-d);margin-bottom:4px}
+.form input{width:100%;font:inherit;font-size:1.05rem;padding:11px 13px;border:2px solid var(--gold);border-radius:12px;background:#fff;color:var(--ink)}
+.form input:focus{outline:3px solid #ecd9ac;border-color:var(--wine)}
+.preview{position:relative;margin:0 auto;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(43,15,26,.25);max-width:420px;background:#2b0f1a}
+.preview>video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%}.preview.roll>video{object-position:50% 40%}.endcard{transition:opacity .5s}.preview.roll:before,.preview.roll .endcard{opacity:0}
+.preview:before{content:"";position:absolute;inset:0 0 auto 0;height:38%;background:linear-gradient(180deg,rgba(20,8,10,.72),rgba(20,8,10,0));z-index:1}
+.endcard{position:absolute;z-index:2;top:5%;left:0;right:0;text-align:center;padding:0 12px}
+.endcard b{display:block;font-family:Georgia,"Times New Roman",serif;color:#f4d58d;font-size:clamp(1.6rem,7.4vw,2.2rem);line-height:1.1;text-shadow:0 2px 10px rgba(0,0,0,.65)}
+.endcard span{display:inline-block;margin-top:8px;background:#fff8ec;color:#7a1020;font-weight:700;font-size:1rem;border-radius:4px;padding:4px 12px;max-width:100%;overflow-wrap:anywhere}
+.endcard span i{font-style:normal;margin-left:14px}
+.endcard.long span{font-size:.84rem}
+.preview .ex{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:18px 10px 8px;text-align:center;font-size:.74rem;color:#fff;background:linear-gradient(0deg,rgba(20,8,10,.75),rgba(20,8,10,0))}
+/* photo preview: drawn on the visitor's own device */
+.preview canvas{display:none;width:100%;aspect-ratio:4/5;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;pointer-events:none}
+.preview.mine canvas{display:block}
+.preview.mine>video,.preview.mine .endcard,.preview.mine:before{display:none}
+.tryit{position:absolute;z-index:3;left:50%;bottom:10px;transform:translateX(-50%);white-space:nowrap;font:inherit;font-weight:700;font-size:1rem;background:#fff8ec;color:var(--wine);border:2px solid var(--gold);border-radius:999px;padding:8px 18px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.tryit:focus-visible{outline:3px solid #ecd9ac}
+.preview.mine .tryit{left:auto;right:10px;top:10px;bottom:auto;transform:none;font-size:.82rem;padding:7px 12px;background:rgba(255,248,236,.92)}
+.pnote{margin:8px auto 0;max-width:420px;text-align:center;font-size:.82rem;color:var(--muted);line-height:1.4}
+.hero .btn.big{display:block;width:100%;font-size:1.12rem;padding:16px 18px}
+.after{font-size:.9rem;color:var(--muted);margin:10px 0 0;text-align:center}
+.after b{color:var(--ink)}
+.seeall{text-align:center;margin:10px 0 0;font-weight:700;font-size:.95rem}
+/* feature rows: film and letter */
+.feature .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:center}
+.feature h2{text-align:left}
+.feature ul{padding-left:20px;margin:0 0 18px;color:#4a3f3a}
+.feature li{margin-bottom:6px}
+.feature .video-card{max-width:340px;width:100%}
+.quote{font-family:Georgia,serif;font-size:1.12rem;line-height:1.6;background:#fffaf1;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 16px;color:var(--wine-d)}
+.quote small{display:block;font-family:-apple-system,Segoe UI,sans-serif;font-size:.78rem;color:var(--muted);margin-top:6px}
+#film{scroll-margin-top:66px}
+/* compact gift list */
+.gifts{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.gift{display:grid;grid-template-columns:92px 1fr auto;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.gift img{width:92px;height:92px;object-fit:cover;object-position:50% 20%;border-radius:10px}
+.gift h3{font-size:1.08rem;margin:0 0 2px}
+.gift p{margin:0;font-size:.92rem;color:#4a3f3a;line-height:1.4}
+.gift .btn{padding:11px 16px;white-space:nowrap;font-size:.95rem}
+footer{background:var(--wine-d);color:#e7d6c8;padding:36px 0 110px;font-size:.92rem}
+footer a{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+/* bottom bar and cookie strip */
+.mbar{display:none}
+#dc-consent{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#1d1416;color:#fff;font-size:14px;line-height:1.4}
+#dc-consent div{max-width:1080px;margin:0 auto;padding:9px 14px;display:flex;align-items:center;gap:10px}
+#dc-consent p{margin:0;flex:1}
+#dc-consent button{font:inherit;font-weight:700;min-width:96px;padding:10px 14px;border:1px solid #fff;border-radius:9px;background:#fff;color:#1d1416;cursor:pointer;white-space:nowrap}
+@media (max-width:860px){
+  header .wrap{height:54px}
+  .brand img{width:34px;height:34px}
+  header .btn{display:none}
+  section{padding:40px 0}
+  #film,#letter,#gifts{scroll-margin-top:54px}
+  .hero{padding:14px 0 30px}
+  .hero .wrap{grid-template-columns:1fr;grid-template-areas:"t" "v" "c";row-gap:12px}
+  .kicker{font-size:.8rem;padding:4px 11px;margin-bottom:8px}
+  .hero h1{font-size:1.65rem;margin-bottom:.25em}
+  .hero p.sub{font-size:1rem;margin-bottom:10px}
+  .hero .form{margin-bottom:0}
+  .preview>video{aspect-ratio:7/6;object-position:50% 18%}.preview.roll>video{object-position:50% 44%}
+  .preview canvas{aspect-ratio:7/6}
+  .steps,.feature .wrap,.charlie .wrap{grid-template-columns:1fr}
+  .feature .wrap{gap:20px}
+  .feature h2{text-align:center}
+  .feature .btn{display:block}
+  .feature .video-card{max-width:270px}
+  .gift{grid-template-columns:76px 1fr;gap:4px 12px}
+  .gift img{width:76px;height:76px;grid-row:1}
+  .gift .btn{grid-column:1 / -1;margin-top:8px}
+  .mbar.on{display:block;position:fixed;left:0;right:0;bottom:var(--strip,0px);z-index:30;padding:9px 12px;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+  .mbar .btn{display:block;padding:12px 8px}
+}
+.tiers{background:var(--cream,#fbf6ef)}
+.tiers .trow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;margin-top:22px}
+.tier{position:relative;background:#fff;border:1px solid #e6dccf;border-radius:18px;padding:24px 22px;display:flex;flex-direction:column}
+.tier h3{margin:0 0 4px}
+.tier .tprice{font-family:Georgia,serif;font-size:2.2rem;font-weight:700;color:var(--wine);margin-bottom:10px}
+.tier ul{padding-left:18px;margin:0 0 12px;font-size:.95rem;line-height:1.45}
+.tier li{margin-bottom:6px}
+.tier .tval{font-size:.85rem;font-weight:700;color:var(--green);margin:0 0 12px}
+.tier .btn{margin-top:auto;width:100%;font-size:.95rem}
+.tier.pop{border:3px solid var(--wine);box-shadow:0 10px 30px rgba(120,20,40,.15);transform:scale(1.03)}
+.tier .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--wine);color:#fff;font-weight:700;font-size:.8rem;padding:4px 14px;border-radius:999px;white-space:nowrap}
+.tiers .tnote{text-align:center;margin-top:22px;font-size:.95rem}
+@media (max-width:860px){.tiers .trow{grid-template-columns:1fr;gap:26px}.tier.pop{order:-1;transform:none}}
+/* "Your movie" poster before the tiers: who it's for, the name, then the poster, then the price */
+.mymovie{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:center;max-width:780px;margin:0 auto 6px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.poster{position:relative;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 28%,#8a2233 0%,#3a1220 55%,#1e0910 100%);color:#fbeee0;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 12px 18px;box-shadow:0 12px 30px rgba(43,15,26,.3)}
+.poster:before{content:"";position:absolute;inset:0;background:radial-gradient(2px 2px at 20% 15%,#fff8 50%,transparent 51%),radial-gradient(2px 2px at 70% 22%,#fff6 50%,transparent 51%),radial-gradient(3px 3px at 45% 35%,#fff5 50%,transparent 51%),radial-gradient(2px 2px at 85% 48%,#fff6 50%,transparent 51%),radial-gradient(2px 2px at 12% 55%,#fff5 50%,transparent 51%),radial-gradient(3px 3px at 60% 8%,#fff4 50%,transparent 51%)}
+.poster canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}
+.poster .pp{position:relative;z-index:1}
+.poster .pk{font-size:.66rem;letter-spacing:.16em;font-weight:600;opacity:.9}
+.poster .pt{font-family:Georgia,serif;font-size:1.75rem;line-height:1.05;color:#f4d58d;margin:8px 0 2px;overflow-wrap:anywhere}
+.poster .ps{font-family:Georgia,serif;font-size:1.15rem}
+.poster .pf{font-size:.78rem;margin-top:12px;border-top:1px solid #f4d58d66;padding-top:8px}
+.poster.mine canvas{display:block}.poster.mine:before{display:none}
+.poster.mine .pk,.poster.mine .pt,.poster.mine .ps{display:none}
+.poster.mine .pp{position:absolute;top:10px;left:10px;right:10px}.poster.mine .pf{margin:0;border:0;background:rgba(30,8,14,.6);border-radius:999px;padding:4px 8px}
+.mymovie h3{font-size:1.05rem;margin:0 0 8px}
+.mymovie .step2{margin-top:14px}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.who button{border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:8px 14px;font:inherit;font-size:.92rem;cursor:pointer;color:var(--ink)}
+.who button.on{background:var(--wine);color:#fff;border-color:var(--wine)}
+.mymovie input{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.mymovie .who input{width:150px;padding:8px 12px;border-radius:999px;font-size:.92rem}
+.mymovie .mnext{margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.poster .pfree{position:absolute;top:0;left:0;right:0;z-index:2;background:#f4d58d;color:#5a1420;font-weight:800;font-size:.72rem;letter-spacing:.16em;padding:6px 0}
+.poster.mine .pp{top:36px}
+.mymovie .mfree{margin:0 0 12px;padding:8px 12px;background:#fff4d6;border-radius:10px;font-size:.95rem;color:#5a1420}
+@media (max-width:860px){.mymovie{grid-template-columns:1fr;padding:16px}.poster{width:200px;margin:0 auto}}
+/* 12-17: first screen = a family watching their dog's film on the TV (like Joshua's), quiz before prices, one product */
+.tvroom{position:relative;max-width:440px;margin:0 auto;aspect-ratio:895/1000;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(43,15,26,.25);background:#d9cbb8}
+.tvroom img{position:absolute;inset:0;width:100%;height:auto}
+.tvroom video{position:absolute;left:19.44%;top:31%;width:35.2%;height:18.4%;object-fit:cover;clip-path:polygon(0 0,100% 0,99.4% 96.7%,1.3% 100%)}
+.tvroom .tvplay{position:absolute;left:19.44%;top:31%;width:35.2%;height:18.4%}
+@media (max-width:860px){.tvroom{aspect-ratio:895/820}.tvroom video,.tvroom .tvplay{top:37.8%;height:22.44%}.hero p.sub{display:none}.hero .pnote{display:none}}
+.hero .free1{font-size:.92rem;color:var(--ink);margin:10px 0 0;text-align:center}
+.hero .free1 b{color:var(--green)}
+.proof{margin:12px auto 0;max-width:440px;text-align:center;font-family:Georgia,serif;font-size:1.05rem;color:var(--wine-d)}
+.proof span{display:block;font-family:-apple-system,Segoe UI,sans-serif;font-size:.8rem;color:var(--muted)}
+body:not(.allgifts) #letter,body:not(.allgifts) #gifts{display:none}
+.smallgifts{text-align:center;margin:18px 0 0;font-size:.95rem}
+/* quiz */
+#quiz{position:fixed;inset:0;z-index:60;background:var(--cream);overflow-y:auto;-webkit-overflow-scrolling:touch}
+#quiz[hidden]{display:none}
+body.qopen{overflow:hidden}
+.qz-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--cream);border-bottom:1px solid var(--line)}
+.qz-bar button{border:0;background:none;font-size:1.7rem;line-height:1;color:var(--wine-d);cursor:pointer;width:36px;height:36px}
+.qz-bar button:disabled{visibility:hidden}
+.qz-prog{flex:1;height:8px;background:#eadfce;border-radius:99px;overflow:hidden}
+.qz-prog i{display:block;height:100%;width:25%;background:var(--wine);border-radius:99px;transition:width .3s}
+.qz-meta{text-align:center;font-size:.82rem;color:var(--muted);margin:10px 0 0}
+.qz-step{max-width:520px;margin:0 auto;padding:18px 18px 40px}
+.qz-step[hidden]{display:none}
+.qz-step h2{font-size:1.6rem;margin:8px 0 6px}
+.qz-hint{text-align:center;color:var(--muted);font-size:.95rem;margin:0 0 16px}
+.qz-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.qz-opts button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 8px;border:2px solid var(--line);background:#fff;border-radius:14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
+.qz-opts button i{font-style:normal;font-size:1.7rem;line-height:1.2}
+.qz-opts button.on,.qz-opts button:hover{border-color:var(--wine)}
+.qz-step input[type=text]{width:100%;font:inherit;font-size:1.1rem;padding:13px 14px;border:2px solid var(--gold);border-radius:12px;background:#fff;color:var(--ink);margin-top:12px}
+.qz-step .btn{display:block;width:100%;margin-top:14px;font-size:1.08rem;padding:15px}
+.qz-step .btn[disabled]{opacity:.45;pointer-events:none}
+.qz-poster{width:230px;margin:6px auto 0}
+.qz-step .pnote{margin-top:10px}
+.qz-step .tryit{position:static;transform:none;display:block;margin:12px auto 0;box-shadow:none}
+#pricing,#mymovie{scroll-margin-top:70px}
+#mymovie .qdone{display:none}
+#mymovie.done .qask{display:none}
+#mymovie.done .qdone{display:block}
+.qz-story{text-align:center;font-family:Georgia,serif;font-size:1.08rem;color:var(--wine-d);margin:14px 0 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="Charlie, our golden retriever"><span>Dame Charlie<small>Pet Christmas movies &amp; gifts</small></span></a>
+    <a class="btn small" href="#start">Make my pet's movie</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO: type the name, see the real end card -->
+<section class="hero">
+  <div class="wrap">
+    <div class="h-t">
+      <span class="kicker">🎄 Order by 24 December for Christmas Day (23 December outside the UK)</span>
+      <h1><span data-own>Your pet's</span> own Christmas movie</h1>
+      <p class="sub">Made from your photos. Their name said and sung, and your own message at the end.</p>
+    </div>
+    <div class="h-v">
+      <div class="tvroom">
+        <img src="assets/movie_night.jpg" width="895" height="1000" alt="A family on the sofa with their golden retriever, watching her Christmas movie on the TV">
+        <video id="hv" src="assets/tv_loop.mp4" muted loop autoplay playsinline preload="auto" aria-hidden="true"></video>
+        <a class="tvplay" href="#film" aria-label="Watch Charlie's film with sound"></a>
+      </div>
+      <p class="pnote">Charlie, our puppy, and her film. Made with AI.</p>
+    </div>
+    <div class="h-c">
+      <a class="btn big" href="#start">Make <span data-poss>my pet's</span> movie</a>
+      <p class="free1"><b>Free preview:</b> see their movie poster first. No card needed. Movies from £29.</p>
+      <p class="seeall"><a href="#film">▶ Watch Charlie's film with sound</a> &nbsp;·&nbsp; <a href="#pricing">See prices</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE AFTER -->
+<section class="ba">
+  <div class="wrap">
+    <h2>It really looks like them</h2>
+    <p class="lead">Left: a real photo of Charlie. Right: a scene from her film, made with AI from photos like that. We check every scene against your photos before we send it.</p>
+    <img src="assets/before_after.jpg" width="1200" height="900" style="height:auto" alt="A real photo of Charlie next to a Christmas scene made from it" loading="lazy">
+  </div>
+</section>
+
+<!-- THE FILM -->
+<section class="feature" id="film">
+  <div class="wrap">
+    <div>
+      <div class="video-card"><video src="assets/sample_sound.mp4" poster="assets/sample_sound_poster.jpg" controls playsinline preload="none" aria-label="Charlie's Christmas film, 45 seconds, with narration and song"></video></div>
+      <p class="caption">▶ Tap for sound. Charlie's film, 45 seconds, with narration and her own song. Made with AI.</p>
+    </div>
+    <div>
+      <span class="tag">The full movie</span>
+      <h2>The Christmas Movie</h2>
+      <div class="price">from £29 <small style="font-size:.45em;font-weight:600">free gifts included</small></div>
+      <ul>
+        <li>Christmas scenes starring <span data-name>your pet</span>, true to life and made from your photos</li>
+        <li>Their name said by a sweet child narrator and sung in a little song</li>
+        <li>Their naughtiest Christmas habit, written into the story</li>
+        <li>Ends with <em>“Merry Christmas, <span data-to>Mum</span>”</em> and your own message, big on screen and read out</li>
+        <li>Every movie comes with a fold-up gift card (scan the QR code inside and the film plays), a matching e-card and 3 phone wallpapers</li>
+        <li>Choose 45, 60 or 75 seconds below. Extra pets are £12 each: email us first.</li>
+      </ul>
+      <a class="btn" href="#start">Make <span data-poss>my pet's</span> movie</a>
+      <span id="gift-edition"></span>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING: 3 tiers. Desktop shows the biggest first; on phones the Special shows first. -->
+<section id="pricing" class="tiers">
+  <div class="wrap">
+    <h2>Choose <span data-poss>your pet's</span> movie</h2>
+    <p class="lead">All three are made from your own photos, with their name said and sung and your message at the end. Pay once, no subscription. Order by 24 December for Christmas Day.</p>
+    <div class="mymovie" id="mymovie">
+      <div class="poster" id="poster" aria-live="polite">
+        <div class="pfree">FREE PREVIEW</div>
+        <canvas id="pv2" aria-hidden="true"></canvas>
+        <div class="pp">
+          <div class="pk">DAME CHARLIE PRESENTS</div>
+          <div class="pt"><span data-poss>Your pet's</span></div>
+          <div class="ps">Christmas Movie</div>
+          <div class="pf">A gift for <span data-to>Mum</span> · Christmas Day</div>
+        </div>
+      </div>
+      <div>
+        <div class="qdone"><h3><span data-poss>Your pet's</span> Christmas Movie</h3><p>A gift for <b data-to>Mum</b>. <a href="#start">Change answers</a></p><p class="mnext"><b>Now choose the length below.</b> After you pay, you send us 3–5 photos and we start straight away.</p></div>
+        <div class="qask">
+        <p class="mfree"><b>Free preview:</b> see <span data-poss>your pet's</span> movie poster now. No card needed.</p>
+        <h3>1. Who is it for?</h3>
+        <div class="who" id="who">
+          <button type="button" data-v="Mum">Mum</button><button type="button" data-v="Dad">Dad</button><button type="button" data-v="Nan">Nan</button><button type="button" data-v="My love">My partner</button>
+          <input id="to3" type="text" maxlength="14" placeholder="Or type a name" autocomplete="off" autocapitalize="words" enterkeyhint="done" aria-label="Who the movie is for">
+        </div>
+        <h3 class="step2">2. Your pet's name</h3>
+        <input id="pn3" type="text" maxlength="16" placeholder="Biscuit" autocomplete="off" autocapitalize="words" enterkeyhint="done" aria-label="Your pet's name">
+        <p class="mnext"><b>3. Choose <span data-poss>your pet's</span> movie below.</b> After you pay, you send us 3–5 photos and we start straight away.</p>
+        </div>
+      </div>
+    </div>
+    <div class="trow">
+      <div class="tier">
+        <h3>The Director's Cut</h3>
+        <div class="tprice">£49</div>
+        <ul>
+          <li>About 75 seconds, 10 Christmas scenes</li>
+          <li>Your own letter (up to 60 words), read out at the end</li>
+          <li>Everything in the Christmas Special, plus:</li>
+          <li>Dame Charlie's Nice List Verdict video, 4 Christmas cards and a Nice List certificate</li>
+          <li>The full 2½-minute song, HD photos of every scene and a square version for social media</li>
+          <li>Ready within 6 hours (daytime, UK)</li>
+        </ul>
+        <p class="tval">Includes over £40 of extras, free</p>
+        <a class="btn" data-value="49" href="#?utm_source=site">Choose the Director's Cut – £49</a>
+      </div>
+      <div class="tier pop">
+        <span class="badge">Most popular</span>
+        <h3>The Christmas Special</h3>
+        <div class="tprice">£39</div>
+        <ul>
+          <li>About 60 seconds, 8 Christmas scenes</li>
+          <li>Your message (up to 30 words), big on screen and read out</li>
+          <li>A widescreen version for the TV on Christmas Day</li>
+          <li>An HD poster to print and a 6-page storybook</li>
+          <li>Gift card with QR code, e-card and 3 phone wallpapers</li>
+          <li><b>Ready within 6 hours (daytime, UK)</b></li>
+        </ul>
+        <p class="tval">Includes £20 of extras, free</p>
+        <a class="btn" data-value="39" href="#?utm_source=site">Choose the Christmas Special – £39</a>
+      </div>
+      <div class="tier">
+        <h3>The Classic</h3>
+        <div class="tprice">£29</div>
+        <ul>
+          <li>About 45 seconds, 6 Christmas scenes</li>
+          <li>Your short message (up to 15 words) at the end</li>
+          <li>Gift card with QR code, e-card and 3 phone wallpapers</li>
+          <li>Ready within 6 hours (daytime, UK)</li>
+        </ul>
+        <a class="btn" data-value="29" href="#?utm_source=site">Choose the Classic – £29</a>
+      </div>
+    </div>
+    <p class="tnote">Photos sent 8am–6pm UK time: ready within 6 hours. Sent after 6pm: ready by 2pm the next day.<br>More than one pet? Each extra pet is £12, on any movie. <a href="#">Email us</a> before you pay and we will send you your payment link.</p>
+    <p class="smallgifts"><a href="#gifts" data-allgifts>Looking for a smaller gift? See the Christmas Letter, cards and more, from £4.99</a></p>
+  </div>
+</section>
+
+<!-- THE LETTER -->
+<section class="feature" id="letter" style="background:#fff">
+  <div class="wrap">
+    <div>
+      <div class="video-card"><video src="assets/letter_sample.mp4" poster="assets/letter_poster_happy.jpg" controls playsinline preload="none"></video></div>
+      <p class="caption">▶ Tap for sound. Charlie's letter, 20 seconds. Made with AI.</p>
+    </div>
+    <div>
+      <span class="tag">The heart-warmer</span>
+      <h2>A Christmas Letter from <span data-name>Your Pet</span></h2>
+      <div class="form">
+        <div><label for="pn2">Your pet's name</label><input id="pn2" type="text" maxlength="16" placeholder="Biscuit" autocomplete="off" autocapitalize="words" enterkeyhint="done"></div>
+        <div><label for="to2">A gift for</label><input id="to2" type="text" maxlength="14" placeholder="Mum" autocomplete="off" autocapitalize="words" enterkeyhint="done"></div>
+      </div>
+      <div class="quote">“Dear <span data-to>Mum</span>, this Christmas, I found you a present! One sock. Sorry…”<br>Love, <span data-from>Biscuit</span><small>From Charlie's letter. Yours uses your pet's own naughty habit.</small></div>
+      <div class="price">£19.99</div>
+      <ul>
+        <li>20 seconds: <span data-name>your pet</span> “writes” a Christmas letter</li>
+        <li>Read aloud by a sweet child narrator, with their name and yours</li>
+        <li><b>Free gifts included:</b> a matching e-card and 3 phone wallpapers</li>
+      </ul>
+      <a class="btn" data-value="19.99" href="#?utm_source=site">Get <span data-poss>my pet's</span> letter – £19.99</a>
+      <p class="after">Pay, then send us 3–5 photos. Ready within 24 hours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lead">No app, no account. Everything arrives by email, nothing in the post.</p>
+    <div class="steps">
+      <div class="step"><h3>Choose and pay</h3><p>Pay securely with Stripe: card, Apple Pay or Klarna.</p></div>
+      <div class="step"><h3>Send 3–5 photos</h3><p>You'll go straight to a short form: photos, their name and their naughtiest Christmas habit.</p></div>
+      <div class="step"><h3>Watch within 6 hours</h3><p>Photos sent 8am–6pm UK time: ready within 6 hours. Sent after 6pm: ready by 2pm the next day. We email you a private link to watch on a phone, laptop or TV, download, and share on WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ALL GIFTS -->
+<section id="gifts" style="background:#fff">
+  <div class="wrap">
+    <h2>All gifts &amp; prices</h2>
+    <p class="lead">Every gift is made from your own photos. Examples show our puppy Charlie.</p>
+    <div class="gifts">
+      <div class="gift"><img src="assets/sample_poster.jpg" alt="Charlie in a red bow by the Christmas tree" loading="lazy"><div><h3>The Christmas Movie</h3><p>45, 60 or 75 seconds. Name said and sung, your own message at the end, a QR gift card, e-card and 3 phone wallpapers. The 60 and 75-second movies add a TV version, HD poster and storybook. Ready within 6 hours (daytime, UK).</p></div><a class="btn" href="#pricing">From £29</a></div>
+      <div class="gift"><img src="assets/letter_poster_happy.jpg" alt="Charlie with a red bow next to wrapped presents" loading="lazy"><div><h3>A Christmas Letter from Your Pet</h3><p>20 seconds, read aloud by a child narrator. Free: e-card and 3 phone wallpapers.</p></div><a class="btn" data-value="19.99" href="#?utm_source=site">Buy – £19.99</a></div>
+      <div class="gift"><img src="assets/mini.jpg" alt="Charlie in a Santa hat by the fire" loading="lazy"><div><h3>Mini Christmas Movie</h3><p>30 seconds, 3 scenes. Name on screen, Christmas music, gift card.</p></div><a class="btn" data-value="14.99" href="#?utm_source=site">Buy – £14.99</a></div>
+      <div class="gift"><img src="assets/twopets.jpg" alt="Charlie pulling a Christmas stocking off the fireplace" loading="lazy"><div><h3>More than one pet?</h3><p>Every movie can star two, three or more pets together, for £12 per extra pet. Email us before you pay and we will send you your payment link.</p></div><a class="btn" href="#pricing">From £29</a></div>
+      <div class="gift"><img src="assets/verdict.jpg" alt="Charlie with a borrowed Christmas stocking, from the Nice List Verdict video" loading="lazy"><div><h3>Nice List Verdict video</h3><p>15 seconds: Dame Charlie reads out their name and naughtiest habit, then stamps them NICE LIST.</p></div><a class="btn" data-value="9.99" href="#?utm_source=site">Buy – £9.99</a></div>
+      <div class="gift"><img src="assets/cards.jpg" alt="Four Christmas cards starring Charlie" loading="lazy"><div><h3>Christmas Card Pack</h3><p>4 cards signed from your pet. Print-ready PDF and phone-size images.</p></div><a class="btn" data-value="7.99" href="#?utm_source=site">Buy – £7.99</a></div>
+      <div class="gift"><img src="assets/cert.jpg" alt="A Santa's Nice List certificate" loading="lazy"><div><h3>Santa's Nice List Certificate</h3><p>A4 certificate with photo, name and cheekiest habit, plus their Nice List poster in HD.</p></div><a class="btn" data-value="4.99" href="#?utm_source=site">Buy – £4.99</a></div>
+    </div>
+    <div class="addons" style="max-width:820px;margin-left:auto;margin-right:auto">
+      <strong>Every Christmas Movie includes your message, a QR gift card, e-card and 3 wallpapers for free.</strong> More than one pet? <a href="#">Email us</a> before you pay. Optional extras at checkout for the smaller gifts: Rush delivery within 12 hours +£10 · the narrator reads your own short letter +£5 · HD poster with no watermark +£4 · Add a second pet to the Mini +£9 · Printable 4-page storybook +£6.
+    </div>
+  </div>
+</section>
+
+<!-- MEET CHARLIE -->
+<section class="charlie" id="charlie" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="pair">
+      <figure><img src="assets/charlie_real.jpg" alt="A real photo of Charlie, our golden retriever puppy" loading="lazy"><figcaption>The real Charlie</figcaption></figure>
+      <figure><img src="assets/letter_poster_happy.jpg" alt="Charlie in a Christmas scene made with AI" loading="lazy" style="object-position:50% 60%"><figcaption>Made with AI from her photos</figcaption></figure>
+    </div>
+    <div>
+      <h2>Made by a small UK team (and Charlie)</h2>
+      <p>Charlie is a real 8-month-old golden retriever who lives with us in London. “Dame” is her Nice List title, and she takes it very seriously (even though, in her own movie, she stole a Christmas stocking).</p>
+      <p>Every picture and video of Charlie on this site is made with AI from her own real photos, taken by her family. Your pet's film is made the same way, from your photos only.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#fff" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Will it really look like my pet?</summary><p>We make every scene from your own photos and compare each one side by side with them before sending. Clear, well-lit photos of their face work best.</p></details>
+      <details><summary>When do I need to order for Christmas?</summary><p>Order by 24 December and it's ready for Christmas Day (photos sent 8am–6pm UK time: ready within 6 hours. Sent after 6pm: ready by 2pm the next day). Ordering on the 24th? Order and send your photos by 12 noon UK time.</p></details>
+      <details><summary>Can I order from the US, Australia or New Zealand?</summary><p>Yes. Everything comes by email, so there is no postage and nothing to wait for at the door. Our prices are in pounds: £39 is about US$51, A$79 or NZ$95, and the exact amount depends on your bank's rate on the day. Please order by 23 December so the time difference doesn't catch you out.</p></details>
+      <details><summary>How long does it take?</summary><p>Christmas Movies: photos sent 8am–6pm UK time: ready within 6 hours. Sent after 6pm: ready by 2pm the next day. Smaller gifts: within 24 hours of receiving your photos, or within 12 hours with Rush delivery.</p></details>
+      <details><summary>Does it work for cats and other pets?</summary><p>Yes, dogs and cats. For other pets, email us first and we'll tell you honestly if it will work.</p></details>
+      <details><summary>How is it delivered?</summary><p>By email, as a private link where you can watch, download and share. Printables come as PDF and image files. Nothing is posted.</p></details>
+      <details><summary>Is it made with AI?</summary><p>Yes. We use AI tools to create the scenes, song and voice from your photos, and we check every film against your photos before it's sent. Our scenes, songs and Dame Charlie character are our own: we don't use film characters, logos, other brands' artwork or anyone else's pet.</p></details>
+      <details><summary>What happens to my photos?</summary><p>We only use them to make your order. Please send photos you took or have permission to use. We never post your pet or use it in our ads without asking you first, and we don't sell your data. We keep your photos only as long as we need them for your order, and delete them whenever you ask. The name you type and the photo you pick for the preview at the top of this page stay on your device. We only use a Meta ad cookie if you click Accept.</p></details>
+      <details><summary>Can I get a refund?</summary><p>Each gift is personalised digital content, so once we've started making it the 14-day cancellation right no longer applies (you agree to this when you order). This doesn't affect your statutory rights. Full details in our <a href="#">FAQ &amp; Terms</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">Dame Charlie</strong> · Personalised pet Christmas movies &amp; gifts · London, UK<br>Contact: <a href="#">the contact address</a></div>
+    <div><a href="#">FAQ, Terms &amp; who we are</a> · <a href="#">Already paid? Send your photos</a> · <a href="#gifts" data-allgifts>Smaller gifts</a> · <a href="#">Also on Etsy</a><br>Made with AI · Payments by Stripe · One optional Meta ad cookie, only if you accept</div>
+  </div>
+</footer>
+
+<div id="quiz" role="dialog" aria-modal="true" aria-label="Make your pet's movie" hidden>
+  <div class="qz-bar"><button type="button" id="qz-back" aria-label="Back">‹</button><div class="qz-prog"><i id="qz-fill"></i></div><button type="button" id="qz-x" aria-label="Close">×</button></div>
+  <p class="qz-meta">Free preview · Takes about a minute · No card needed</p>
+  <div class="qz-step" data-step="1">
+    <h2>Who is this movie for?</h2>
+    <p class="qz-hint">Their name goes at the end: “Merry Christmas, Mum”.</p>
+    <div class="qz-opts" id="qz-who">
+      <button type="button" data-v="Mum"><i>👩</i>Mum</button><button type="button" data-v="Dad"><i>👨</i>Dad</button>
+      <button type="button" data-v="My love"><i>❤️</i>My partner</button><button type="button" data-v="Nan"><i>👵</i>Nan</button>
+      <button type="button" data-v="Grandad"><i>👴</i>Grandad</button><button type="button" data-v="Everyone"><i>🎄</i>The whole family</button>
+    </div>
+    <input id="to" type="text" maxlength="14" placeholder="Or type their name" autocomplete="off" autocapitalize="words" enterkeyhint="next" aria-label="Who the movie is for">
+    <button type="button" class="btn" data-next>Next</button>
+  </div>
+  <div class="qz-step" data-step="2" hidden>
+    <h2>What's your pet's name?</h2>
+    <p class="qz-hint">It's said by our child narrator and sung in their song.</p>
+    <input id="pn" type="text" maxlength="16" placeholder="Biscuit" autocomplete="off" autocapitalize="words" enterkeyhint="next" aria-label="Your pet's name">
+    <button type="button" class="btn" data-next id="qz-name-next" disabled>Next</button>
+  </div>
+  <div class="qz-step" data-step="3" hidden>
+    <h2><span data-poss>Their</span> naughtiest Christmas habit?</h2>
+    <p class="qz-hint">We write it into the story.</p>
+    <div class="qz-opts" id="qz-habit">
+      <button type="button" data-v="steals the socks"><i>🧦</i>Steals socks</button><button type="button" data-v="opens the presents early"><i>🎁</i>Opens presents early</button>
+      <button type="button" data-v="hogs the sofa"><i>🛋️</i>Hogs the sofa</button><button type="button" data-v="shreds the wrapping paper"><i>📜</i>Shreds the wrapping</button>
+      <button type="button" data-v="knocks over the tree"><i>🎄</i>Knocks the tree</button><button type="button" data-v="is an angel, honestly"><i>😇</i>An angel, honestly</button>
+    </div>
+  </div>
+  <div class="qz-step" data-step="4" hidden>
+    <h2><span data-poss>Your pet's</span> movie poster</h2>
+    <p class="qz-hint">Free preview. Add their photo to see it with their face.</p>
+    <div class="poster qz-poster" id="qposter" aria-live="polite">
+      <div class="pfree">FREE PREVIEW</div>
+      <canvas id="pv" role="img" aria-label="Your pet's movie poster, made with your photo on this device"></canvas>
+      <div class="pp">
+        <div class="pk">DAME CHARLIE PRESENTS</div>
+        <div class="pt"><span data-poss>Your pet's</span></div>
+        <div class="ps">Christmas Movie</div>
+        <div class="pf">A gift for <span data-to>Mum</span> · Christmas Day</div>
+      </div>
+    </div>
+    <button type="button" class="tryit" id="pv-btn">📷 Add their photo</button>
+    <input type="file" id="pv-file" accept="image/*" hidden>
+    <p class="pnote" id="pv-note" role="status">Your photo stays on your device. Nothing is uploaded.</p>
+    <p class="qz-story" id="qz-story"></p>
+    <a class="btn" href="#pricing" id="qz-go">Choose <span data-poss>my pet's</span> movie</a>
+    <p class="qz-hint" style="margin-top:12px">Movies from £29. Pay once, no subscription. After you pay, you send us 3–5 photos. Photos sent 8am–6pm UK time: ready within 6 hours. Sent after 6pm: ready by 2pm the next day.</p>
+  </div>
+</div>
+
+<div class="mbar" id="mbar">
+  <a class="btn" id="mbar-btn" href="#start">Make <span data-poss>my pet's</span> movie</a>
+</div>
+
+<div id="dc-consent" role="region" aria-label="Cookie choice"><div>
+  <p>Can we use one Meta cookie to see which of our ads bring people here? Nothing else is tracked, and the site works the same either way.</p>
+  <button id="dc-decline">No thanks</button>
+  <button id="dc-accept">Accept</button>
+</div></div>
+
+<script>
+/* One product on the page. The smaller gifts show only when asked for, or for visitors from the Letter ad. */
+(function(){var c=(new URLSearchParams(location.search).get('utm_content')||'').toLowerCase();
+function all(){document.body.classList.add('allgifts')}
+if(c==='l1'||/^#(gifts|letter)$/.test(location.hash))all();
+document.querySelectorAll('[data-allgifts]').forEach(function(a){a.addEventListener('click',function(){all()})});})();
+</script>
+<script>
+/* Visitors from the Christmas Letter ad (utm_content=l1) land on the Letter itself, and the bottom button sells the Letter. */
+(function(){var c=(new URLSearchParams(location.search).get('utm_content')||'').toLowerCase();if(c!=='l1')return;
+var src=document.querySelector('#letter a.btn'),b=document.getElementById('mbar-btn');b.href=src.href;b.innerHTML=src.innerHTML;b.setAttribute('data-value','19.99');
+if(location.hash===''||location.hash==='#gifts'){var d=document.documentElement;d.style.scrollBehavior='auto';location.replace('#letter');window.addEventListener('load',function(){setTimeout(function(){d.style.scrollBehavior=''},300)});}})();
+</script>
+<script>
+/* Visitors from the free poster ads (utm_content=p1/p2/p3) land straight on the free poster preview. */
+(function(){var c=(new URLSearchParams(location.search).get('utm_content')||'').toLowerCase();if(!/^p[1-3]$/.test(c))return;
+if(location.hash===''){var d=document.documentElement;d.style.scrollBehavior='auto';location.replace('#mymovie');window.addEventListener('load',function(){setTimeout(function(){d.style.scrollBehavior=''},300)});}})();
+</script>
+<script>
+/* Visitors from an ad (utm_content) see that ad's own words at the top. Everyone else sees the normal page.
+   The Movie comes in 3 tiers, £29 / £39 / £49, extra pets +£12. */
+(function(){var c=(new URLSearchParams(location.search).get('utm_content')||'').toLowerCase();
+var own='<span data-own>your pet\'s</span>',V={
+ c1v8:{k:'🎁 Last-minute gift? Nothing to wrap or post. Order by 24 December.',h:'Last year: socks.<br>This year: '+own+' own Christmas movie.',g:1},
+ t1:{k:'🎁 For the dog lover who has everything. Order by 24 December.',h:'The one gift they don\'t have yet: '+own+' own Christmas movie.',g:1},
+ t2:{k:'⏰ Left it late? Order by 24 December. Ready within 6 hours (daytime, UK).',h:'No post, no queues. Just press play on '+own+' own Christmas movie.',g:1},
+ t3:{k:'🎬 Premiere: Christmas Day. Order by 24 December.',h:'Starring <span data-name>your pet</span>: their own Christmas movie.'},
+ t4:{k:'🎄 Warning: may cause happy tears. Order by 24 December.',h:'<span data-own>Your pet\'s</span> own Christmas movie, made from your photos.'},
+ t5:{k:'🧦 Their naughtiest moment, written into the story. Order by 24 December.',h:'Caught red-pawed? Put it in '+own+' own Christmas movie.'},
+ t6:{k:'🎁 Pop the gift card in a stocking. Scan. Press play. Order by 24 December.',h:'A gift card that plays '+own+' own Christmas movie.'},
+ m1:{k:'🎁 For Mum, from the dog. Order by 24 December.',h:'The present Mum will watch all Christmas: '+own+' own Christmas movie.'},
+ m2:{k:'💌 Dear Mum, I made you a film. Love, the dog. Order by 24 December.',h:'Mum’s present this year: '+own+' own Christmas movie.'},
+ m3:{k:'🎁 For the mum who has everything. Order by 24 December.',h:'Mum has everything. Except '+own+' own Christmas movie.'},
+ mm1:{k:'⏰ Not sorted her present yet? Order by 24 December.',h:'Let the dog sort it: '+own+' own Christmas movie.'},
+ mm2:{k:'🎁 Not sorted hers yet? The dog has. Order by 24 December.',h:'<span data-own>Your pet\'s</span> own Christmas movie, made from your photos.'},
+ mm3:{k:'📺 On the telly this Christmas: the dog. Order by 24 December.',h:'<span data-own>Your pet\'s</span> own Christmas movie, made from your photos.'},
+ g1:{k:'🎁 For Mum, Dad, Nan, her or him. Order by 24 December.',h:'The Christmas gift for anyone who loves their dog: '+own+' own Christmas movie.',g:1},
+ g2:{k:'🎁 For Nan, from the dog. Order by 24 December.',h:'The present Nan will play every Christmas: '+own+' own Christmas movie.',g:1},
+ g3:{k:'🧦 Dad’s getting socks again? Not this year. Order by 24 December.',h:'The dog made Dad a film: '+own+' own Christmas movie.',g:1},
+ g4:{k:'✅ Christmas gift sorted. Ready within 6 hours (daytime, UK). Order by 24 December.',h:'No queues, nothing to post: '+own+' own Christmas movie.',g:1},
+ us1:{k:'🎁 For Mom, from the dog. Order by 23 December. From £29 (about $39).',h:'The present Mom will watch all Christmas: '+own+' own Christmas movie.'},
+ us2:{k:'💌 Dear Mom, I made you a movie. Love, the dog. Order by 23 December.',h:'Mom’s present this year: '+own+' own Christmas movie.'},
+ us3:{k:'🎁 Haven’t got hers yet? The dog has. Order by 23 December.',h:'<span data-own>Your pet\'s</span> own Christmas movie, made from your photos.'},
+ no1:{k:'🎁 For Mum, Dad, Nan, her or him. Order by 23 December.',h:'The Christmas gift for anyone who loves their dog: '+own+' own Christmas movie.',g:1},
+ no2:{k:'✅ Christmas gift sorted. Ready within 6 hours (daytime, UK). Order by 23 December.',h:'No queues, nothing to post: '+own+' own Christmas movie.',g:1},
+ no3:{k:'🧦 Dad’s getting socks again? Not this year. Order by 23 December.',h:'The dog made Dad a film: '+own+' own Christmas movie.',g:1},
+ no4:{k:'🎁 For Nan, from the dog. Order by 23 December.',h:'The present Nan will play every Christmas: '+own+' own Christmas movie.',g:1}
+},v=V[c];if(!v)return;
+var k=document.querySelector('.hero .kicker'),h=document.querySelector('.hero h1'),af=document.querySelector('.hero .after');
+k.textContent=v.k;h.innerHTML=v.h;
+})();
+</script>
+<script>
+/* Visitors from the US ads (utm_content=us1/us2/us3) see "Mom" instead of "Mum" and the 23 December deadline. */
+(function(){var c=(new URLSearchParams(location.search).get('utm_content')||'').toLowerCase();if(!/^us\d$/.test(c))return;
+document.querySelectorAll('button[data-v="Mum"]').forEach(function(b){b.setAttribute('data-v','Mom');b.lastChild.textContent='Mom'});
+document.querySelectorAll('[data-to]').forEach(function(e){if(e.textContent==='Mum')e.textContent='Mom'});
+document.querySelectorAll('body *').forEach(function(e){if(e.children.length===0&&e.textContent.indexOf('Order by 24 December for Christmas Day (23 December outside the UK)')>-1)e.textContent=e.textContent.replace('Order by 24 December for Christmas Day (23 December outside the UK)','Order by 23 December for Christmas Day')});
+})();
+</script>
+<script>
+/* Pass the ad source (?utm_source=meta&utm_content=a) on to Stripe so each order shows where it came from.
+   "-np" is added when the visitor used the name preview, "-pp" when they tried their own photo.
+   The name and the photo are never sent anywhere. */
+(function(){
+  var q=new URLSearchParams(location.search),clean=function(v){return (v||'').replace(/[^a-z0-9_-]/gi,'').slice(0,30)};
+  var s=clean(q.get('utm_source')),c=clean(q.get('utm_content')),tag=s?(c?s+'_'+c:s):'site';
+  function tagLinks(t){document.querySelectorAll('a[href*="buy.stripe.com"]').forEach(function(a){try{var u=new URL(a.href);if(s)u.searchParams.set('utm_source',s);if(c)u.searchParams.set('utm_content',c);u.searchParams.set('client_reference_id',t);a.href=u.toString();}catch(e){}});}
+  tagLinks(tag);
+
+  var pn=document.getElementById('pn'),to=document.getElementById('to'),each=function(sel,f){document.querySelectorAll(sel).forEach(f)};
+  var orig=new Map();each('[data-name],[data-poss],[data-own],[data-to],[data-from]',function(e){orig.set(e,e.textContent)});
+  var used=false,qdone=false;
+  /* Order source tag: -pp used their photo, -qz finished the quiz, -np typed a name */
+  function retag(){tagLinks(tag+(photo?'-pp':qdone?'-qz':used?'-np':''))}
+  function tidy(v){v=v.replace(/\s+/g,' ').trim();return v.replace(/(^|[ -])([a-z])/g,function(m,p,c){return p+c.toUpperCase()})}
+  function show(){
+    var n=tidy(pn.value),t=tidy(to.value);
+    try{localStorage.setItem('dc_pet',n);localStorage.setItem('dc_to',t)}catch(e){}
+    syncMine(n,t);
+    each('[data-name],[data-from]',function(e){e.textContent=n||orig.get(e)});
+    each('[data-poss],[data-own]',function(e){e.textContent=n?n+"'s":orig.get(e)});
+    each('[data-to]',function(e){e.textContent=t||orig.get(e)});
+    if(n&&!used){used=true;retag();}
+    var nb=document.getElementById('qz-name-next');if(nb)nb.disabled=!n;
+    draw();
+  }
+
+  /* Title-screen preview with the visitor's own photo. Read and drawn in the browser only. */
+  var photo=null,box=document.getElementById('qposter'),cv=document.getElementById('pv'),file=document.getElementById('pv-file'),pbtn=document.getElementById('pv-btn'),note=document.getElementById('pv-note');
+  function fitText(x,t,size,max,face){do{x.font='700 '+size+'px '+face;size-=2}while(x.measureText(t).width>max&&size>18)}
+  function draw(){
+    if(!photo)return;
+    var W=900,H=Math.round(W*(cv.clientHeight||1125)/(cv.clientWidth||900)),x=cv.getContext('2d'),n=tidy(pn.value),serif='Georgia,"Times New Roman",serif';
+    cv.width=W;cv.height=H;
+    var k=Math.max(W/photo.naturalWidth,H/photo.naturalHeight),w=photo.naturalWidth*k,h=photo.naturalHeight*k;
+    x.drawImage(photo,(W-w)/2,(H-h)*.2,w,h);
+    x.globalCompositeOperation='soft-light';x.fillStyle='rgba(255,170,70,.38)';x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over';
+    var v=x.createRadialGradient(W/2,H*.42,W*.28,W/2,H*.45,H*.8);v.addColorStop(0,'rgba(30,8,14,0)');v.addColorStop(1,'rgba(30,8,14,.72)');x.fillStyle=v;x.fillRect(0,0,W,H);
+    /* warm fairy lights around the edges */
+    [[.05,.10,26],[.13,.04,16],[.03,.27,18],[.10,.40,12],[.95,.30,22],[.90,.42,13],[.97,.52,17],[.04,.56,20],[.27,.03,12],[.52,.04,14],[.40,.07,9]].forEach(function(b){var g=x.createRadialGradient(W*b[0],H*b[1],0,W*b[0],H*b[1],b[2]*2);g.addColorStop(0,'rgba(255,224,150,.85)');g.addColorStop(.45,'rgba(255,200,110,.4)');g.addColorStop(1,'rgba(255,200,110,0)');x.fillStyle=g;x.fillRect(W*b[0]-60,H*b[1]-60,120,120)});
+    var g=x.createLinearGradient(0,H*.5,0,H);g.addColorStop(0,'rgba(30,8,14,0)');g.addColorStop(.55,'rgba(30,8,14,.82)');g.addColorStop(1,'rgba(30,8,14,.95)');x.fillStyle=g;x.fillRect(0,H*.5,W,H*.5);
+    /* watermark */
+    x.save();x.translate(W/2,H*.4);x.rotate(-.42);x.textAlign='center';x.textBaseline='middle';x.font='700 120px '+serif;x.fillStyle='rgba(255,255,255,.2)';x.fillText('PREVIEW',0,0);x.restore();
+    x.textAlign='center';x.textBaseline='alphabetic';x.shadowColor='rgba(0,0,0,.7)';x.shadowBlur=14;
+    x.fillStyle='#fbeee0';x.font='600 28px -apple-system,"Segoe UI",Roboto,sans-serif';x.fillText('DAME CHARLIE PRESENTS',W/2,H-232);
+    x.fillStyle='#f4d58d';var t=(n?n+'\u2019s':'Your pet\u2019s');fitText(x,t,104,W-90,serif);x.fillText(t,W/2,H-136);
+    x.fillStyle='#fff8ec';fitText(x,'Christmas Movie',66,W-90,serif);x.fillText('Christmas Movie',W/2,H-66);x.shadowBlur=0;
+    note.innerHTML='<b>Their poster, with your photo.</b> It stays on your device. The real film puts them into brand-new Christmas scenes.';copyPoster();
+  }
+  pbtn.addEventListener('click',function(){file.click()});
+  file.addEventListener('change',function(){
+    var f=file.files&&file.files[0];if(!f)return;
+    var u=URL.createObjectURL(f),i=new Image();
+    i.onload=function(){photo=i;box.classList.add('mine');pbtn.textContent='📷 Change photo';draw();retag();};
+    i.onerror=function(){URL.revokeObjectURL(u);note.textContent='Sorry, that photo would not open. Please try a JPG, or a screenshot of it.'};
+    i.src=u;file.value='';
+  });
+  window.addEventListener('resize',draw);
+  /* The Letter has its own pair of boxes; both pairs stay in step */
+  [[pn,'pn2'],[to,'to2'],[document.getElementById('pn2'),'pn'],[document.getElementById('to2'),'to']].forEach(function(p){var i=p[0],o=document.getElementById(p[1]);i.addEventListener('input',function(){o.value=i.value;show()});i.addEventListener('keydown',function(e){if(e.key==='Enter')i.blur()})});
+  /* The poster above the price cards: same name, same "gift for", same photo (drawn on this device only) */
+  function copyPoster(){var c2=document.getElementById('pv2'),po=document.getElementById('poster');if(!photo||!c2)return;c2.width=cv.width;c2.height=cv.height;c2.getContext('2d').drawImage(cv,0,0);po.classList.add('mine')}
+  function syncMine(n,t){var a=document.getElementById('pn3'),b=document.getElementById('to3');if(a&&document.activeElement!==a)a.value=pn.value;if(b&&document.activeElement!==b)b.value=to.value;
+    document.querySelectorAll('#who button').forEach(function(x){x.classList.toggle('on',!!t&&x.getAttribute('data-v')===t)})}
+  [['pn3',pn],['to3',to]].forEach(function(p){var i=document.getElementById(p[0]);if(!i)return;i.addEventListener('input',function(){p[1].value=i.value;p[1].dispatchEvent(new Event('input'))});i.addEventListener('keydown',function(e){if(e.key==='Enter')i.blur()})});
+  document.querySelectorAll('#who button').forEach(function(x){x.addEventListener('click',function(){to.value=x.getAttribute('data-v');to.dispatchEvent(new Event('input'));var b=document.getElementById('to3');if(b)b.value=to.value})});
+  try{var sp=localStorage.getItem('dc_pet'),st=localStorage.getItem('dc_to');if(sp&&!pn.value)pn.value=sp;if(st&&!to.value)to.value=st;['pn2','to2'].forEach(function(id,k){var e=document.getElementById(id);if(e)e.value=(k?to:pn).value})}catch(e){}
+  show();
+
+  /* Quiz before the prices: who it's for, name, naughty habit, then their free poster */
+  var qz=document.getElementById('quiz'),steps=qz.querySelectorAll('.qz-step'),cur=1,back=document.getElementById('qz-back'),lastFocus=null;
+  function step(n){cur=n;steps.forEach(function(s){s.hidden=+s.getAttribute('data-step')!==n});document.getElementById('qz-fill').style.width=(n*25)+'%';back.disabled=n===1;qz.scrollTop=0;
+    var f=qz.querySelector('.qz-step[data-step="'+n+'"] input[type=text]');if(f&&n===2)setTimeout(function(){f.focus()},60);if(n===4)draw();}
+  function openQ(){lastFocus=document.activeElement;qz.hidden=false;document.body.classList.add('qopen');step(tidy(to.value)&&tidy(pn.value)?(cur>1?cur:1):1)}
+  function closeQ(){qz.hidden=true;document.body.classList.remove('qopen');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#start"]');if(!a)return;e.preventDefault();openQ()});
+  document.getElementById('qz-x').addEventListener('click',closeQ);back.addEventListener('click',function(){if(cur>1)step(cur-1)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!qz.hidden)closeQ()});
+  qz.querySelectorAll('[data-next]').forEach(function(b){b.addEventListener('click',function(){step(cur+1)})});
+  [to,pn].forEach(function(i){i.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(i===to||tidy(pn.value))step(cur+1)}})});
+  document.querySelectorAll('#qz-who button').forEach(function(x){x.addEventListener('click',function(){to.value=x.getAttribute('data-v');to.dispatchEvent(new Event('input'));
+    document.querySelectorAll('#qz-who button').forEach(function(y){y.classList.toggle('on',y===x)});setTimeout(function(){step(2)},180)})});
+  function story(){var h='';try{h=localStorage.getItem('dc_habit')||''}catch(e){}var n=tidy(pn.value)||'your pet',s=document.getElementById('qz-story');
+    s.textContent=h?'Coming Christmas Day: '+n+', who '+h+'.':'';document.querySelectorAll('#qz-habit button').forEach(function(y){y.classList.toggle('on',y.getAttribute('data-v')===h)})}
+  document.querySelectorAll('#qz-habit button').forEach(function(x){x.addEventListener('click',function(){try{localStorage.setItem('dc_habit',x.getAttribute('data-v'))}catch(e){}story();setTimeout(function(){step(4)},180)})});
+  pn.addEventListener('input',story);story();
+  document.getElementById('qz-go').addEventListener('click',function(e){e.preventDefault();qdone=true;retag();closeQ();document.getElementById('mymovie').classList.add('done');
+    var mb=document.getElementById('mbar-btn');if(mb.getAttribute('href')==='#start'){var sp=document.querySelector('.tier.pop a.btn');mb.href=sp.href;mb.setAttribute('data-value','39');mb.textContent=sp.textContent}
+    var p=document.getElementById('mymovie'),d=document.documentElement;d.style.scrollBehavior='auto';p.scrollIntoView();d.style.scrollBehavior=''});
+  if(location.hash==='#start')openQ();
+
+  /* Bottom buy button appears once the main button has scrolled out of view */
+  var mbar=document.getElementById('mbar'),main=document.querySelector('.hero .btn.big');
+  function bar(){mbar.classList.toggle('on',main.getBoundingClientRect().bottom<60)}
+  window.addEventListener('scroll',bar,{passive:true});window.addEventListener('load',bar);bar();
+  /* Only one video plays at a time */
+  /* First screen: silent clips from the film. The gift card shows over the last clip, or all the time once a name is typed */
+  var hv=document.getElementById('hv');
+  /* iPhone, iPad and Safari need byte-range support, which this host does not have, so they get the same films cut into small files (HLS) */
+  if(/Apple/.test(navigator.vendor||'')&&hv.canPlayType('application/vnd.apple.mpegurl'))document.querySelectorAll('video[src$=".mp4"]').forEach(function(v){v.src=v.getAttribute('src').replace(/^assets\/(.+)\.mp4$/,'assets/hls/$1.m3u8');v.load()});
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){hv.removeAttribute('autoplay');hv.pause()}
+  var vids=document.querySelectorAll('video:not(#hv)');vids.forEach(function(v){v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v)o.pause()})})});
+})();
+</script>
+<!-- Meta Pixel with consent (loads only after the visitor clicks Accept) -->
+<script>
+window.DC_PIXEL_ID='';
+(function(){
+  var id=window.DC_PIXEL_ID; if(!id||id.indexOf('PIXEL')===0) return;
+  function load(){
+    if(window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',id); fbq('track','PageView');
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="buy.stripe.com"]');if(a)try{fbq('track','InitiateCheckout',{value:parseFloat(a.getAttribute('data-value')||'0'),currency:'GBP'})}catch(e){}});
+  }
+  var c=null; try{c=localStorage.getItem('dc_consent')}catch(e){}
+  if(c==='yes'){load();return;} if(c==='no')return;
+  var box=document.getElementById('dc-consent'); if(!box) return; box.style.display='block'; var root=document.documentElement; function strip(){root.style.setProperty('--strip',(box.style.display==='none'?0:box.offsetHeight)+'px')} strip(); window.addEventListener('resize',strip);
+  document.getElementById('dc-accept').onclick=function(){try{localStorage.setItem('dc_consent','yes')}catch(e){} box.style.display='none'; strip(); load();};
+  document.getElementById('dc-decline').onclick=function(){try{localStorage.setItem('dc_consent','no')}catch(e){} box.style.display='none'; strip();};
+})();
+</script>
+
+</body>
+</html>
